@@ -16,3 +16,5 @@ Static site (HTML, CSS, a little JavaScript). No build step.
 
 ## Add a case study
 Copy `work/skin-by-tea/` to `work/<name>/`, edit the text and images, and add a card to `work/index.html`.
+
+

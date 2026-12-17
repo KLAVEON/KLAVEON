@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /KLAVEON/lab/
+Disallow: /lab/
 Sitemap: https://klaveon.github.io/KLAVEON/sitemap.xml
